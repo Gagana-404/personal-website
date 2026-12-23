@@ -1,3 +1,4 @@
+
 /* style.css - common styles for all pages */
 body {
   font-family: Verdana, Arial, sans-serif;
@@ -55,12 +56,20 @@ p, li {
   text-align: center;
   padding: 50px 35px;
 }
-.home img {
+.photo-placeholder {
   width: 150px;
   height: 190px;
-  object-fit: cover;
   border: 3px solid #2d3142;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-weight: bold;
+  color: #2d3142;
+  font-size: 16px;
 }
+
+/* buttons */
 .button {
   display: inline-block;
   background-color: #2d3142;
